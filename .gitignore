@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+*.vmdk
+*.vmem
+*.vmsn
+*.ova
+*.ovf
+*.log
+secrets/
